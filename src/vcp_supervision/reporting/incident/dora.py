@@ -8,20 +8,28 @@ IMPORTANT: This module provides *support tools* for DORA reporting.
 It does NOT generate actual regulatory submissions. Final submissions
 must be prepared according to your NCA's specific requirements.
 
-Regulatory Context:
-- DORA Article 19: Incident classification
-- DORA Article 20: Incident reporting obligations
-- DORA Article 21: Harmonisation of content and templates
-- DORA Article 22: Centralisation of incident reporting
-- DORA Article 23: Feedback from competent authorities
+Regulatory Context (Regulation (EU) 2022/2554):
+- DORA Article 17: ICT-related incident management process
+- DORA Article 18: Classification of ICT-related incidents and cyber threats
+- DORA Article 19: Reporting of major ICT-related incidents
+- DORA Article 20: Harmonisation of reporting content and templates
+- DORA Article 21: Centralisation of reporting
+- DORA Article 22: Supervisory feedback
+- DORA Article 23: Payment-related incidents (certain entities)
 
-Timeframe Targets (based on ESAs RTS/ITS):
-- Initial report: ~4 hours after classification
-- Intermediate report: ~72 hours (as needed)
-- Final report: ~1 month after resolution
+Timeframe Targets (PoC approximations):
+- Initial report: 4 hours after classification
+- Intermediate report: 72 hours after the previous report
+- Final report: 30 days after resolution
 
-Note: Specific timeframes are defined in ESAs RTS/ITS and may
-be subject to updates. Always refer to the latest regulatory text.
+Note: The time limits are set by Article 5 of Delegated Regulation (EU)
+2025/301. They differ from the targets above: the initial notification is
+also due no later than 24 hours after the entity became aware of the
+incident, the intermediate report is counted from the initial notification,
+and the final report is due within one month of the latest intermediate
+report. This module does not apply those rules and does not determine
+whether a report was on time. Always refer to the regulatory text.
+(Article labels and this note corrected 25 December 2026; behaviour unchanged.)
 """
 
 from __future__ import annotations
