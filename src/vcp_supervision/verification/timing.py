@@ -53,7 +53,12 @@ class TimingVerifier:
     requirements for the target jurisdiction(s).
     
     Regulatory Alignment:
-    - EU RTS 25: 100µs for HFT, 1ms for non-HFT
+    - EU RTS 25: 100µs for HFT, 1ms for non-HFT. RTS 25 was repealed with
+      effect from 2 March 2026 by Delegated Regulation (EU) 2025/1155
+      (Articles 11-16, Annex IV). The values and reference strings below
+      still follow RTS 25; Annex IV, Table 2 has no general 1ms class and
+      asks for 0.1µs granularity for HFT. See
+      docs/regulatory/REGULATORY_MAPPING.md, section 1.1.
     - UK RTS 25: Same as EU (onshored)
     - US CAT NMS: 50ms for BDs, 100µs for SROs, nanosecond granularity
     - Japan FIEA: Millisecond recommended
